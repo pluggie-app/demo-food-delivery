@@ -1,6 +1,6 @@
 # Food delivery demo: gaps
 
-What building this showed. Each one is a row in `.docs/BACKLOG.md`.
+What building this showed.
 
 - **`pluggie.yaml` covers Content and the Dispatch pool.** Features, the Geo fence, the Notify template and the Search index are still created by the seed.
 - **No published CLI release.** The installer scripts point at a placeholder URL, so the quickstart uses `npm run apply`.

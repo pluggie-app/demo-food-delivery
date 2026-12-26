@@ -2,6 +2,7 @@
   "name": "pluggie-demo-food-delivery",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=22"
@@ -12,7 +13,8 @@
     "flow": "tsx --env-file=.env src/flow.ts",
     "web": "tsx --env-file=web/.env web/src/node.ts",
     "typecheck": "tsc --noEmit && tsc --noEmit -p web",
-    "test": "vitest run"
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test"
   },
   "dependencies": {
     "openapi-fetch": "0.17.0",

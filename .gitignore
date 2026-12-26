@@ -3,3 +3,6 @@ node_modules
 .wrangler
 web/.env
 *.secrets.env
+.env
+.dev.vars
+.secrets

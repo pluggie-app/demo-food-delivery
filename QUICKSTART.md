@@ -3,7 +3,7 @@
 You need Node 22+ and a Pluggie project (an app with a `dev` environment) on a server that has Content, Catalog, Search, Geo, Dispatch, Payments, Notify and Media.
 
 ```bash
-cd demos/food-delivery
+git clone https://github.com/pluggie-app/demo-food-delivery && cd demo-food-delivery
 cp .env.example .env
 # edit .env: PLUGGIE_TOKEN (personal management token), PLUGGIE_APP_ID
 npm ci

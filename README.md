@@ -83,13 +83,17 @@ Live: <https://burrow-food-delivery.partners-0a6.workers.dev>
 - `pluggie.yaml`: the Content backend and the Dispatch pool as config-as-code
 - `src/`: `apply.ts`, `seed.ts`, `flow.ts`, the typed request builders and the `Burrow` order logic
 - `cloudflare.config.ts`, `wrangler.jsonc`: the Worker deploy (`cf deploy`; the assets directory is in `wrangler.jsonc`)
-- `web/`: the web UI on the [starter-app kit](../../packages/starter-kit/template) (`web/src/pluggie` is its client)
+- `web/`: the web UI on the [starter-app kit](https://github.com/pluggie-app/starter-app) (`web/src/pluggie` is its client)
 - `test/`: Vitest
 
 ## What `pluggie.yaml` does not cover yet
 
-`pluggie.yaml` declares Content and the Dispatch pool. The seed creates the rest (features, Geo fence, Notify template, Search index, the couriers' agents). Geo fences, Notify templates and Jobs have config kinds now; moving them in is tracked as `DEMO-FOOD-YAML`. Other gaps found while building this are in [GAPS.md](GAPS.md).
+`pluggie.yaml` declares Content and the Dispatch pool. The seed creates the rest (features, Geo fence, Notify template, Search index, the couriers' agents). Geo fences, Notify templates and Jobs have config kinds now, but this demo does not use them yet. Other gaps found while building this are in [GAPS.md](GAPS.md).
 
 ## Test mode only
 
 Payments use the fake processor. Nothing here moves real money. The seed and the flow mint short-lived environment tokens, keep them in memory and revoke them when they finish.
+
+## License
+
+MIT
